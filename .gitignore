@@ -31,3 +31,4 @@ testgrid.txt
 
 # Vercel test build output
 vercel-out/
+.vercel
